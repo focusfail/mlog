@@ -17,8 +17,6 @@ int main(void) {
     LOG_INFO("I can format too. %s", "See!");
 }
 ```
---
-
 It will insert the full path of the file into the message.
 If you don't want that you can add `-ffile-prefix-map=/path/to/your/source/=/`
 to your compile commands. (Only works for GCC/Clang afaik)
